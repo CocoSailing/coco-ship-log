@@ -1,0 +1,30 @@
+{
+  "name": "coco-ship-log",
+  "version": "1.0.1",
+  "displayName": "COCO Helm Edition",
+  "private": true,
+  "type": "module",
+  "homepage": "https://CocoSailing.github.io/coco-ship-log",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.37",
+    "@types/react-dom": "^18.2.15",
+    "@vitejs/plugin-react": "^4.3.1",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.41",
+    "tailwindcss": "^3.4.10",
+    "typescript": "^5.4.5",
+    "vite": "^5.4.2",
+    "gh-pages": "^6.1.1"
+  }
+}
